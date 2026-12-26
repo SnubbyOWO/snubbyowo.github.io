@@ -1,5 +1,9 @@
 --- NEW ---
-# Version 4.2
+# Version 4.3
+- Added Beatrix as the multiplayer player model, replacing dummy one
+- Reduced host overhead world syncing for MP
+- Added more preloading for Beatrix, The Reef, Moss Blanket, and Indigo Quarry
+-- Previous --
 - Major performance optimizations for singleplayer and multiplayer
 - Distant areas now only visually load for the player who is actually there (multiplayer)
 - Fixed high quality shadows going through leaves
